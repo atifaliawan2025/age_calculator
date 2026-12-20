@@ -1,0 +1,54 @@
+name: age_calculator
+description: "Age Calculator – Date & Birthday. Calculate exact age, birthday countdowns, and save profiles offline."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.20.2
+  share_plus: ^11.0.0
+  url_launcher: ^6.3.2
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  flutter_timezone: ^5.0.1
+  package_info_plus: ^9.0.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/branding/app_icon.png
+  adaptive_icon_background: "#5B4BFF"
+  adaptive_icon_foreground: assets/branding/app_icon.png
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#5B4BFF"
+  image: assets/branding/app_icon.png
+  android_12:
+    color: "#5B4BFF"
+    image: assets/branding/app_icon.png
+  ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
